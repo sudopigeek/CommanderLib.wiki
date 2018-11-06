@@ -8,4 +8,14 @@ Installing CommanderLib is simple.
 
 1.  First, download CommanderLibraries.dll from the Release page.
 
-2.  Go to your Cosmos OS project and right-click it:
+
+
+2.  Go to your Cosmos OS project and right-click it, hover over "Add", and select "Reference..":
+
+[[https://github.com/sudopigeek/CommanderLib_v1/blob/master/Snapshots/Snapshot - 2.png|alt=image]]
+
+3.  In the dialog box that appears, click "Browse", select CommanderLibraries.dll from your Downloads folder, and check the checkbox beside the file if it isn't already.  Then click "OK":
+
+[[https://github.com/sudopigeek/CommanderLib_v1/blob/master/Snapshots/Snapshot - 3.png|alt=image]]
+
+That is all there is.  Now that you have it installed, continue to other pages in this Wiki about how to use its functions.
