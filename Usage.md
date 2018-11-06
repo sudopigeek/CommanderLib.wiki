@@ -20,6 +20,7 @@
      Masks console input with a character of your choice. Use it like so:
        `System.Console.Write("Password: ");`
        `string password = TextFormatting.PasswordMask('*');`
+        If you don't want the asterisk, replace it with any character that you want displayed.
        PasswordMask automatically gets user input, so there is no need for Console.Readline().
 
 * FileActions.ReadFile
