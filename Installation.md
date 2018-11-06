@@ -18,4 +18,4 @@ Installing CommanderLib is simple.
 
 [[https://github.com/sudopigeek/CommanderLib_v1/blob/master/Snapshots/Snapshot - 3.png|alt=image]]
 
-That is all there is.  Now that you have it installed, continue to other pages in this Wiki about how to use its functions.
+That is all there is.  Now that you have it installed, continue to the Usage page about how to use its functions.
