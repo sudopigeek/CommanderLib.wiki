@@ -6,7 +6,7 @@ Welcome to the Installation page!
 Installing CommanderLib is simple.  
 
 
-1.  First, download CommanderLibraries.dll from the Release page.
+1.  First, download CommanderLibraries_[version].dll from the Release page.
 
 
 
