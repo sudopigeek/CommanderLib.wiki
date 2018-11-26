@@ -10,7 +10,7 @@ Installing CommanderLib is simple.
 
 
 
-2.  Go to your Cosmos OS project and right-click it, hover over "Add", and select "Reference..":
+2.  Go to your C# project and right-click it, hover over "Add", and select "Reference..":
 
 [[https://github.com/sudopigeek/CommanderLib_v1/blob/master/Snapshots/Snapshot - 2.png|alt=image]]
 
